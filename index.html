@@ -26,7 +26,7 @@
       aria-label="Game area. Drag the gold aiming marker and release to fire."
     ></canvas>
 
-    <!-- PART 2: START SCREEN -->
+    <!-- START SCREEN -->
     <section
       id="startOverlay"
       class="start-overlay"
@@ -46,6 +46,79 @@
           Get ready for a colourful cannon adventure!
         </p>
 
+        <!-- PART 3: GAME INSTRUCTIONS -->
+        <div class="start-instructions">
+
+          <div class="instruction-card">
+            <div class="instruction-icon" aria-hidden="true">
+              🎯
+            </div>
+
+            <div class="instruction-content">
+              <h2>AIM</h2>
+
+              <p>
+                Hold the left mouse button and drag
+                the gold marker to adjust your trajectory.
+              </p>
+            </div>
+          </div>
+
+          <div class="instruction-card">
+            <div class="instruction-icon" aria-hidden="true">
+              💥
+            </div>
+
+            <div class="instruction-content">
+              <h2>FIRE</h2>
+
+              <p>
+                Release the mouse button to launch
+                your cannonball along the dotted path.
+              </p>
+            </div>
+          </div>
+
+          <div class="instruction-card">
+            <div class="instruction-icon" aria-hidden="true">
+              ☝️
+            </div>
+
+            <div class="instruction-content">
+              <h2>TOUCH CONTROLS</h2>
+
+              <p>
+                On touchscreen devices, drag the gold
+                marker with your finger and release to fire.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- GAME OBJECTIVE -->
+        <div class="objective-panel">
+
+          <h2>YOUR MISSION</h2>
+
+          <p>
+            Destroy the rising balloons before they
+            reach the spikes!
+          </p>
+
+          <div class="objective-rules">
+            <span class="rule-positive">
+              ✦ Balloon hit = +1 point
+            </span>
+
+            <span class="rule-negative">
+              ✦ Balloon escapes = -1 heart
+            </span>
+          </div>
+
+        </div>
+
+        <!-- START BUTTON -->
         <button
           id="startButton"
           class="start-button"
@@ -55,7 +128,7 @@
         </button>
 
         <p class="start-caption">
-          Click Start Game when you're ready.
+          Good luck, defender!
         </p>
 
       </div>
@@ -63,6 +136,7 @@
 
     <!-- SOUND CONTROL -->
     <div class="top-controls">
+
       <button
         id="muteButton"
         class="icon-button"
@@ -73,6 +147,7 @@
         <span class="speaker-icon" aria-hidden="true">♪</span>
         <span id="muteLabel">Sound on</span>
       </button>
+
     </div>
 
     <!-- AIMING INSTRUCTIONS -->
@@ -87,6 +162,7 @@
       aria-labelledby="gameOverTitle"
       aria-live="assertive"
     >
+
       <div class="game-over-panel">
 
         <div class="panel-kicker">
@@ -125,14 +201,11 @@
         </button>
 
       </div>
+
     </section>
 
   </main>
 
   <script type="module" src="./js/main.js"></script>
 </body>
-</html>
-
-</body>
-
 </html>
