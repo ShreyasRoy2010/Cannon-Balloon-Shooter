@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  >
+
+  <meta name="theme-color" content="#75eee8">
+
+  <title>Cannon Balloon Shooter</title>
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <main
+    class="game-shell"
+    aria-label="Cannon Balloon Shooter game"
+  >
+
+    <canvas
+      id="gameCanvas"
+      aria-label="Game area. Drag the gold aiming marker and release to fire."
+    ></canvas>
+
+    <!-- START SCREEN -->
+    <section
+      id="startOverlay"
+      class="start-overlay"
+      aria-labelledby="startTitle"
+    >
+      <div class="start-panel">
+
+        <p class="start-kicker">
+          BALLOON DEFENCE
+        </p>
+
+        <h1 id="startTitle">
+          Cannon Balloon Shooter
+        </h1>
+
+        <p class="start-description">
+          Get ready for a colourful cannon adventure!
+        </p>
+
+        <!-- PART 3: GAME INSTRUCTIONS -->
+        <div class="start-instructions">
+
+          <div class="instruction-card">
+            <div class="instruction-icon" aria-hidden="true">
+              🎯
+            </div>
+
+            <div class="instruction-content">
+              <h2>AIM</h2>
+
+              <p>
+                Hold the left mouse button and drag
+                the gold marker to adjust your trajectory.
+              </p>
+            </div>
+          </div>
+
+          <div class="instruction-card">
+            <div class="instruction-icon" aria-hidden="true">
+              💥
+            </div>
+
+            <div class="instruction-content">
+              <h2>FIRE</h2>
+
+              <p>
+                Release the mouse button to launch
+                your cannonball along the dotted path.
+              </p>
+            </div>
+          </div>
+
+          <div class="instruction-card">
+            <div class="instruction-icon" aria-hidden="true">
+              ☝️
+            </div>
+
+            <div class="instruction-content">
+              <h2>TOUCH CONTROLS</h2>
+
+              <p>
+                On touchscreen devices, drag the gold
+                marker with your finger and release to fire.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- GAME OBJECTIVE -->
+        <div class="objective-panel">
+
+          <h2>YOUR MISSION</h2>
+
+          <p>
+            Destroy the rising balloons before they
+            reach the spikes!
+          </p>
+
+          <div class="objective-rules">
+            <span class="rule-positive">
+              ✦ Balloon hit = +1 point
+            </span>
+
+            <span class="rule-negative">
+              ✦ Balloon escapes = -1 heart
+            </span>
+          </div>
+
+        </div>
+
+        <!-- START BUTTON -->
+        <button
+          id="startButton"
+          class="start-button"
+          type="button"
+        >
+          Start Game
+        </button>
+
+        <p class="start-caption">
+          Good luck, defender!
+        </p>
+
+      </div>
+    </section>
+
+    <!-- SOUND CONTROL -->
+    <div class="top-controls">
+
+      <button
+        id="muteButton"
+        class="icon-button"
+        type="button"
+        aria-label="Mute sound"
+        title="Mute sound"
+      >
+        <span class="speaker-icon" aria-hidden="true">♪</span>
+        <span id="muteLabel">Sound on</span>
+      </button>
+
+    </div>
+
+    <!-- AIMING INSTRUCTIONS -->
+    <div class="aim-hint" id="aimHint">
+      Drag the gold marker to aim · release to fire
+    </div>
+
+    <!-- GAME OVER SCREEN -->
+    <section
+      id="gameOverOverlay"
+      class="overlay is-hidden"
+      aria-labelledby="gameOverTitle"
+      aria-live="assertive"
+    >
+
+      <div class="game-over-panel">
+
+        <div class="panel-kicker">
+          BALLOON DEFENCE
+        </div>
+
+        <h1 id="gameOverTitle">
+          Game Over!
+        </h1>
+
+        <p class="panel-subtitle">
+          The balloons got past the cannon.
+        </p>
+
+        <div class="results-row">
+
+          <div class="result-tile">
+            <span>FINAL SCORE</span>
+            <strong id="finalScore">00</strong>
+          </div>
+
+          <div class="result-tile">
+            <span>HIGH SCORE</span>
+            <strong id="finalHighScore">00</strong>
+          </div>
+
+        </div>
+
+        <button
+          id="restartButton"
+          class="restart-button"
+          type="button"
+        >
+          Play Again
+          <span aria-hidden="true">↻</span>
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
