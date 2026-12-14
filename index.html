@@ -1,43 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
+  <meta charset="utf-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  >
 
-    <meta name="theme-color" content="#82eee8">
+  <meta name="theme-color" content="#75eee8">
 
-    <title>Cannon Balloon Shooter</title>
+  <title>Cannon Balloon Shooter</title>
 
-    <!-- External stylesheet -->
-    <link rel="stylesheet" href="style.css">
-
+  <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
+  <main
+    class="game-shell"
+    aria-label="Cannon Balloon Shooter game"
+  >
 
-    <!-- Main game container -->
-    <main class="game-container">
+    <canvas
+      id="gameCanvas"
+      aria-label="Game area. Drag the gold aiming marker and release to fire."
+    ></canvas>
 
-        <!-- Game display area -->
-        <canvas
-            id="gameCanvas"
-            width="960"
-            height="540"
-            aria-label="Cannon Balloon Shooter game area"
+    <!-- PART 2: START SCREEN -->
+    <section
+      id="startOverlay"
+      class="start-overlay"
+      aria-labelledby="startTitle"
+    >
+      <div class="start-panel">
+
+        <p class="start-kicker">
+          BALLOON DEFENCE
+        </p>
+
+        <h1 id="startTitle">
+          Cannon Balloon Shooter
+        </h1>
+
+        <p class="start-description">
+          Get ready for a colourful cannon adventure!
+        </p>
+
+        <button
+          id="startButton"
+          class="start-button"
+          type="button"
         >
-            Your browser does not support HTML Canvas.
-        </canvas>
-        <div class="placeholder-text">
-          <h1>Cannon Balloon Shooter</h1>
-          <p>Game surface — foundation only</p>
+          Start Game
+        </button>
+
+        <p class="start-caption">
+          Click Start Game when you're ready.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- SOUND CONTROL -->
+    <div class="top-controls">
+      <button
+        id="muteButton"
+        class="icon-button"
+        type="button"
+        aria-label="Mute sound"
+        title="Mute sound"
+      >
+        <span class="speaker-icon" aria-hidden="true">♪</span>
+        <span id="muteLabel">Sound on</span>
+      </button>
+    </div>
+
+    <!-- AIMING INSTRUCTIONS -->
+    <div class="aim-hint" id="aimHint">
+      Drag the gold marker to aim · release to fire
+    </div>
+
+    <!-- GAME OVER SCREEN -->
+    <section
+      id="gameOverOverlay"
+      class="overlay is-hidden"
+      aria-labelledby="gameOverTitle"
+      aria-live="assertive"
+    >
+      <div class="game-over-panel">
+
+        <div class="panel-kicker">
+          BALLOON DEFENCE
         </div>
 
-    </main>
+        <h1 id="gameOverTitle">
+          Game Over!
+        </h1>
+
+        <p class="panel-subtitle">
+          The balloons got past the cannon.
+        </p>
+
+        <div class="results-row">
+
+          <div class="result-tile">
+            <span>FINAL SCORE</span>
+            <strong id="finalScore">00</strong>
+          </div>
+
+          <div class="result-tile">
+            <span>HIGH SCORE</span>
+            <strong id="finalHighScore">00</strong>
+          </div>
+
+        </div>
+
+        <button
+          id="restartButton"
+          class="restart-button"
+          type="button"
+        >
+          Play Again
+          <span aria-hidden="true">↻</span>
+        </button>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
 
 </body>
 
