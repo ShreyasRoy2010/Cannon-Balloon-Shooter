@@ -1,0 +1,89 @@
+/* ==================================
+   GLOBAL RESET
+================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==================================
+   HTML AND BODY
+================================== */
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* ==================================
+   MAIN GAME CONTAINER
+================================== */
+
+.game-container {
+
+    position: relative;
+
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+
+    overflow: hidden;
+
+    background-color: #82eee8;
+}
+
+
+/* ==================================
+   GAME CANVAS
+================================== */
+
+#gameCanvas {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        180deg,
+        #70eee8 0%,
+        #a8f8f1 60%,
+        #c4fff5 100%
+    );
+
+}
+/* Temporary placeholder text */
+
+.placeholder-text {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    color: #194d4b;
+
+    pointer-events: none;
+}
+
+.placeholder-text h1 {
+    font-size: clamp(24px, 4vw, 42px);
+    margin-bottom: 10px;
+}
+
+.placeholder-text p {
+    font-size: 15px;
+    color: #28716c;
+}
